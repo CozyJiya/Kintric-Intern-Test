@@ -1,0 +1,11 @@
+# Offline mode and the evaluation need NOTHING beyond Python 3.10+.
+# Install only the SDK for the provider whose key you put in .env:
+#
+#   pip install anthropic       # ANTHROPIC_API_KEY
+#   pip install google-genai    # GEMINI_API_KEY
+#   pip install openai          # OPENAI_API_KEY (or any OpenAI-compatible server)
+#
+# Versions this was written against:
+# anthropic==2.20.0
+# google-genai==3.9.0
+# openai==3.66.0

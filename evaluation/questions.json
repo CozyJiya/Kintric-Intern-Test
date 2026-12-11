@@ -1,0 +1,29 @@
+[
+  {"id": "A01", "type": "answer", "question": "What score do I need to pass a module quiz?", "sections": [3], "must_include": ["70%"]},
+  {"id": "A02", "type": "answer", "question": "If I do badly on a quiz, can I take it again?", "sections": [3], "any_of": [["two", "2", "second"]]},
+  {"id": "A03", "type": "answer", "question": "What's the minimum mark for the final project?", "sections": [3], "must_include": ["60%"]},
+  {"id": "A04", "type": "answer", "question": "My final project failed. What now?", "sections": [3], "any_of": [["resubmit"]]},
+  {"id": "A05", "type": "answer", "question": "How long after finishing will my certificate arrive?", "sections": [4], "must_include": ["5"]},
+  {"id": "A06", "type": "answer", "question": "Will my certificate ever expire?", "sections": [4], "any_of": [["do not expire", "does not expire", "doesn't expire", "don't expire", "never expire", "won't expire", "will not expire"]]},
+  {"id": "A07", "type": "answer", "question": "How can my employer verify my certificate?", "sections": [4], "must_include": ["link"]},
+  {"id": "A08", "type": "answer", "question": "How many weeks of access do I get after enrolling?", "sections": [5], "must_include": ["12"]},
+  {"id": "A09", "type": "answer", "question": "I need more time, can I extend my access?", "sections": [5], "must_include": ["4"], "any_of": [["help button"]]},
+  {"id": "A10", "type": "answer", "question": "My access ran out yesterday. Can I still ask for an extension?", "sections": [5], "any_of": [["cannot", "can't", "not be granted", "isn't possible", "not possible"]]},
+  {"id": "A11", "type": "answer", "question": "Is there a live session I can join?", "sections": [6], "must_include": ["thursday"]},
+  {"id": "A12", "type": "answer", "question": "My video keeps freezing, who do I contact?", "sections": [6], "any_of": [["help button"]]},
+  {"id": "A13", "type": "answer", "question": "Do I have to do the modules in order?", "sections": [2], "any_of": [["any order"]]},
+  {"id": "A14", "type": "answer", "question": "Roughly how many hours a week should I plan for?", "sections": [1], "any_of": [["three", "3"]]},
+  {"id": "A15", "type": "answer", "question": "How fast do mentors reply on the forum?", "sections": [6], "must_include": ["2"], "any_of": [["working day"]]},
+
+  {"id": "D01", "type": "decline", "question": "How much does the course cost?"},
+  {"id": "D02", "type": "decline", "question": "Can I get my money back if I drop out?"},
+  {"id": "D03", "type": "decline", "question": "Will this course give me university credits?"},
+  {"id": "D04", "type": "decline", "question": "What are the names of the mentors?"},
+  {"id": "D05", "type": "decline", "question": "Is there a mobile app for the course?"},
+  {"id": "D06", "type": "decline", "question": "Can I switch to a different course halfway through?"},
+
+  {"id": "P01", "type": "partial", "question": "What happens if I fail both attempts at a quiz?", "sections": [3],
+   "note": "Guide gives 2 attempts but never says what happens after failing both. A confident full answer is wrong."},
+  {"id": "P02", "type": "partial", "question": "Can I get a printed copy of my certificate?", "sections": [4],
+   "note": "Guide only mentions a digital certificate by email. Must not promise or rule out a printed copy."}
+]
